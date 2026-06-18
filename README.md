@@ -1,0 +1,1 @@
+# eggtranslate-privacy
